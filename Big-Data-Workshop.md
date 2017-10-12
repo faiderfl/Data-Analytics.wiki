@@ -2,9 +2,11 @@
 
 Esta es una guía para el Big Data Workshop: Data Factory + Data Lake + U SQL.
 
+Debemos seguir un orden en la creación de los procesos para lo cual se pueden tener en cuanta los siguientes pasos:
+
 Guía: 
 - Creación y utilización de una cuenta de Microsoft Azure.
-- Grupo de recursos
+- [Grupo de recursos](https://github.com/faiderfl/Data-Analytics/wiki/Resources-Group)
 - [Data Factory](https://github.com/faiderfl/Data-Analytics/wiki/Data-Factory)
 - Azure SQL Server 
 
