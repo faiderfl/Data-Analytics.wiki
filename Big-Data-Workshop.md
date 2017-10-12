@@ -7,6 +7,7 @@ Debemos seguir un orden en la creación de los procesos para lo cual se pueden t
 Guía: 
 - Creación y utilización de una cuenta de Microsoft Azure.
 - [Grupo de recursos](https://github.com/faiderfl/Data-Analytics/wiki/Resources-Group)
+- [Data Lake Store](https://github.com/faiderfl/Data-Analytics/wiki/Data-Lake-Store)
 - [Data Factory](https://github.com/faiderfl/Data-Analytics/wiki/Data-Factory)
 - Azure SQL Server 
 
