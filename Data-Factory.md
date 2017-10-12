@@ -5,3 +5,9 @@ Un data factory es un componente de Azure que permite realizar ELT (Extracción-
 [Pagina web Data Factory ](https://azure.microsoft.com/en-us/services/data-factory/)
 
 [Documentación oficial Data Factory](https://docs.microsoft.com/en-us/azure/data-factory/)
+
+Pasamos a crear el Data Factory:
+
+![](https://github.com/faiderfl/Data-Analytics/blob/master/Images/DF1.png)
+![](https://github.com/faiderfl/Data-Analytics/blob/master/Images/DF2.png)
+![](https://github.com/faiderfl/Data-Analytics/blob/master/Images/DF3.png)
