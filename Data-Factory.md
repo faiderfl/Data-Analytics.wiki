@@ -11,3 +11,14 @@ Pasamos a crear el Data Factory:
 ![](https://github.com/faiderfl/Data-Analytics/blob/master/Images/DF1.png)
 ![](https://github.com/faiderfl/Data-Analytics/blob/master/Images/DF2.png)
 ![](https://github.com/faiderfl/Data-Analytics/blob/master/Images/DF3.png)
+
+Luego vamos a crear un proceso de migración de datos masivos.
+
+![](https://github.com/faiderfl/Data-Analytics/blob/master/Images/DF4.png)
+![](https://github.com/faiderfl/Data-Analytics/blob/master/Images/DF5.png)
+![](https://github.com/faiderfl/Data-Analytics/blob/master/Images/DF6.png)
+![](https://github.com/faiderfl/Data-Analytics/blob/master/Images/DF7.png)
+![](https://github.com/faiderfl/Data-Analytics/blob/master/Images/DF8.png)
+![](https://github.com/faiderfl/Data-Analytics/blob/master/Images/DF9.png)
+![](https://github.com/faiderfl/Data-Analytics/blob/master/Images/DF10.png)
+
