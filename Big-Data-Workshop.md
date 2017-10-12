@@ -8,7 +8,7 @@ Guía:
 1. Creación y utilización de una cuenta de Microsoft Azure.
 2. [Grupo de recursos](https://github.com/faiderfl/Data-Analytics/wiki/Resources-Group)
 3. [Data Lake Store](https://github.com/faiderfl/Data-Analytics/wiki/Data-Lake-Store)
-4. Azure SQL Server 
+4. [SQL database](https://github.com/faiderfl/Data-Analytics/wiki/SQL-database)
 5. [Data Factory](https://github.com/faiderfl/Data-Analytics/wiki/Data-Factory)
 
 
