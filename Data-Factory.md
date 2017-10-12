@@ -31,3 +31,4 @@ Luego vamos a crear un proceso de migración de datos masivos.
 ![](https://github.com/faiderfl/Data-Analytics/blob/master/Images/DF18.png)
 ![](https://github.com/faiderfl/Data-Analytics/blob/master/Images/DF19.png)
 ![](https://github.com/faiderfl/Data-Analytics/blob/master/Images/DF20.png)
+![](https://github.com/faiderfl/Data-Analytics/blob/master/Images/DF21.png)
