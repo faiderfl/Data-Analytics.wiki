@@ -7,3 +7,5 @@ Sobre este se ejecutan los scripts de USQL
 
 ![](https://github.com/faiderfl/Data-Analytics/blob/master/Images/DLA1.png)
 ![](https://github.com/faiderfl/Data-Analytics/blob/master/Images/DLA2.png)
+![](https://github.com/faiderfl/Data-Analytics/blob/master/Images/DLA2.png)
+![](https://github.com/faiderfl/Data-Analytics/blob/master/Images/DLA2.png)
