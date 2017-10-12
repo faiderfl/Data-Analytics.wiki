@@ -9,6 +9,8 @@ Guía:
 2. [Grupo de recursos](https://github.com/faiderfl/Data-Analytics/wiki/Resources-Group)
 3. [Data Lake Store](https://github.com/faiderfl/Data-Analytics/wiki/Data-Lake-Store)
 4. [SQL database](https://github.com/faiderfl/Data-Analytics/wiki/SQL-database)
-5. [Data Factory](https://github.com/faiderfl/Data-Analytics/wiki/Data-Factory)
+5. [Data Lake Analytics](https://github.com/faiderfl/Data-Analytics/wiki/Data-Lake-Analytics)
+6. [Azure Storage](https://github.com/faiderfl/Data-Analytics/wiki/Azure-Storage)
+7. [Data Factory](https://github.com/faiderfl/Data-Analytics/wiki/Data-Factory)
 
 
