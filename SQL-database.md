@@ -10,10 +10,15 @@ Luego revisamos que nos permita conectarnos y le damos permisos a las direccione
 En este ejemplo la dirección del servidor será:
 
 wsbdserver.database.windows.net
+
 User: wsbdadmin
+
 Pass: Admin123
+
 
 ![](https://github.com/faiderfl/Data-Analytics/blob/master/Images/SQL5.png)
 ![](https://github.com/faiderfl/Data-Analytics/blob/master/Images/SQL6.png)
 
 Script para la creación de la tabla:
+
+https://github.com/faiderfl/Data-Analytics/blob/master/SQL%20database/DBScript.sql
