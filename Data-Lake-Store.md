@@ -6,3 +6,7 @@ Se suelen almacenar datos en archivos planos por el tamaño y el manejo sencillo
 ![Data Lake Creation](https://github.com/faiderfl/Data-Analytics/blob/master/Images/DL1.png)
 ![](https://github.com/faiderfl/Data-Analytics/blob/master/Images/DL2.png)
 ![](https://github.com/faiderfl/Data-Analytics/blob/master/Images/DL3.png)
+
+
+Para poder realizar el ejercicio es necesario almacenar en el Data Lake Store el archivo encontrado en la ruta:
+https://github.com/faiderfl/Data-Analytics/blob/master/Data%20Factory/20170918.csv
